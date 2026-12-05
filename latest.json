@@ -1,0 +1,7 @@
+{
+  "versionCode": 113,
+  "versionName": "1.1.13",
+  "sha256": "5d301dc7345f47489ec59c0f328e51676adcdcb0344eac62beec7e89add7a2f9",
+  "apk": "https://raw.githubusercontent.com/bntienhuy96-png/tesla-nav-bridge-releases/2372ee4aa263477b8adb7e33e5ba6bb7f49b832e/NavBridge.apk",
+  "notes": "Thử UUID riêng trước SPP chuẩn (tránh nối nhầm dịch vụ hệ thống của Gear)"
+}
